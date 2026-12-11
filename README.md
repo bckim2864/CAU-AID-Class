@@ -52,6 +52,7 @@ Balanced Accuracy: 0.95
 Enter the sepal.length and petal.length for the iris in the format 'sepal_length,petal_length': 5.1,1.8
 Predicted Label: Virginica
 ```
+In Usage, write your actual script name: python lec13_base.py
 
 ## Notes
 ㆍEnsure that the input for predictions is numeric and follows the correct format ('value1, value2').
@@ -60,6 +61,7 @@ Predicted Label: Virginica
 ## License
 This project is licensed under the [MIT License](LICENSE).
 
-### Author:
+## Author
+
 Developed by bckim2864
 ---
