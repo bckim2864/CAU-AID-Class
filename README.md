@@ -62,6 +62,6 @@ In Usage, write your actual script name: python lec13_base.py
 This project is licensed under the [MIT License](LICENSE).
 
 ## Author
+Developed by 
 
-Developed by bckim2864
 ---
